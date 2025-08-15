@@ -1,0 +1,27 @@
+[31-Jan-2023 18:55:58 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: mensaje in /home/c1532018/public_html/mail/contact.php on line 44
+[18-May-2023 15:02:04 America/Argentina/Buenos_Aires] PHP Warning:  mysqli_connect(): (HY000/2002): Resource temporarily unavailable in /home/c1532018/public_html/proyectos/Config/Conexion.php on line 8
+[18-May-2023 15:02:04 America/Argentina/Buenos_Aires] PHP Fatal error:  Uncaught Error: Call to a member function set_charset() on boolean in /home/c1532018/public_html/proyectos/Config/Conexion.php:9
+Stack trace:
+#0 /home/c1532018/public_html/proyectos.php(5): include()
+#1 /home/c1532018/public_html/index.php(143): include('/home/c1532018/...')
+#2 {main}
+  thrown in /home/c1532018/public_html/proyectos/Config/Conexion.php on line 9
+[02-Jul-2023 18:57:28 America/Argentina/Buenos_Aires] PHP Warning:  mysqli_connect(): MySQL server has gone away in /home/c1532018/public_html/proyectos/Config/Conexion.php on line 8
+[02-Jul-2023 18:57:28 America/Argentina/Buenos_Aires] PHP Warning:  mysqli_connect(): Error while reading greeting packet. PID=17277 in /home/c1532018/public_html/proyectos/Config/Conexion.php on line 8
+[02-Jul-2023 18:57:28 America/Argentina/Buenos_Aires] PHP Warning:  mysqli_connect(): (HY000/2006): MySQL server has gone away in /home/c1532018/public_html/proyectos/Config/Conexion.php on line 8
+[02-Jul-2023 18:57:28 America/Argentina/Buenos_Aires] PHP Fatal error:  Uncaught Error: Call to a member function set_charset() on boolean in /home/c1532018/public_html/proyectos/Config/Conexion.php:9
+Stack trace:
+#0 /home/c1532018/public_html/proyecto.php(4): include()
+#1 {main}
+  thrown in /home/c1532018/public_html/proyectos/Config/Conexion.php on line 9
+[12-Aug-2023 12:28:14 America/Argentina/Buenos_Aires] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on boolean in /home/c1532018/public_html/proyecto.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/c1532018/public_html/proyecto.php on line 8
+[15-Oct-2023 23:21:25 America/Argentina/Buenos_Aires] PHP Warning:  mysqli_connect(): (HY000/2002): Resource temporarily unavailable in /home/c1532018/public_html/proyectos/Config/Conexion.php on line 8
+[15-Oct-2023 23:21:25 America/Argentina/Buenos_Aires] PHP Fatal error:  Uncaught Error: Call to a member function set_charset() on boolean in /home/c1532018/public_html/proyectos/Config/Conexion.php:9
+Stack trace:
+#0 /home/c1532018/public_html/proyectos.php(5): include()
+#1 /home/c1532018/public_html/index.php(143): include('/home/c1532018/...')
+#2 {main}
+  thrown in /home/c1532018/public_html/proyectos/Config/Conexion.php on line 9
